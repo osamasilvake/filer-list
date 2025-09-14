@@ -14,6 +14,7 @@ export default function CategoryFilter({ categoriesPromise }: Props) {
   const searchParams = useSearchParams();
   const router = useRouter();
   const [isPending, startTransition] = useTransition();
+  // const selectedCategories = searchParams.getAll('category');
   const [optimisticCategories, setOptimisticCategories] = useOptimistic(searchParams.getAll('category'));
 
   return (

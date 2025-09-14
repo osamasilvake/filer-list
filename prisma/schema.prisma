@@ -2,21 +2,21 @@
 // learn more about it in the docs: https://pris.ly/d/prisma-schema
 
 generator client {
-    provider = "prisma-client-js"
+  provider = "prisma-client-js"
 }
 
 datasource db {
-    provider          = "sqlserver"
-    url               = env("DATABASE_URL") // Change to "file:./dev.db" with sqlite
-    shadowDatabaseUrl = env("SHADOW_DATABASE_URL") // Remove with sqlite
+  provider = "sqlite"
+  url      = "file:app.db"
 }
+
 
 model Task {
     id          String   @id @default(uuid())
     title       String
     description String?
     createdAt   DateTime @default(now())
-    status      String   @default("TODO")
+    status      String   @default("todo")
     categoryId  Int
     category    Category @relation(fields: [categoryId], references: [id])
     projectId   String

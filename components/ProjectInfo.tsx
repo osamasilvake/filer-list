@@ -4,7 +4,9 @@ import Skeleton from './ui/Skeleton';
 
 function Chip({ children }: { children: React.ReactNode }) {
   return (
-    <span className="w-fit bg-black px-2 py-1 uppercase text-white dark:bg-white dark:text-black">{children}</span>
+    <span className="w-fit rounded-sm bg-black px-2 py-1 uppercase text-white dark:bg-white dark:text-black">
+      {children}
+    </span>
   );
 }
 

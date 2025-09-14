@@ -2,7 +2,7 @@ import { PrismaClient } from '@prisma/client';
 
 const prisma = new PrismaClient();
 
-const PROJECTS = [
+const projects = [
   {
     companyName: 'Company X',
     deliverables: 'Web app;PWA;Documentation',
@@ -150,7 +150,7 @@ const TODOS = [
 
 async function seedTodos() {
   await Promise.all(
-    PROJECTS.map(project => {
+    projects.map(project => {
       return prisma.project.create({
         data: {
           companyName: project.companyName,

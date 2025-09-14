@@ -19,6 +19,7 @@ export default function Search() {
       <label className="font-semibold uppercase" htmlFor="search">
         Search
       </label>
+      {/* {q} */}
       <input
         autoComplete="off"
         id="search"

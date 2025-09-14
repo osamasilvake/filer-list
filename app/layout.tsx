@@ -27,7 +27,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en">
       <body className={cn(GeistSans.className, 'flex flex-col px-4 py-6 sm:px-16 sm:py-16 xl:px-48 2xl:px-96')}>
         <div className="group flex flex-col gap-10">
-          <div className="flex flex-col gap-6">
+          <div className="flex flex-col gap-6 bg-red-500">
             <h1>Project information</h1>
             <ProjectInfo />
           </div>
